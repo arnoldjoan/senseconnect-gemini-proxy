@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SenseConnect</string>
+    <string name="app_tagline">आपका व्यक्तिगत सुगम्यता सहायक</string>
+
+    <!-- Common -->
+    <string name="action_back">वापस</string>
+    <string name="action_cancel">रद्द करें</string>
+    <string name="action_save">सहेजें</string>
+    <string name="action_done">पूर्ण</string>
+    <string name="action_close">बंद करें</string>
+    <string name="action_retry">पुनः प्रयास करें</string>
+    <string name="action_open_settings">सेटिंग्स खोलें</string>
+    <string name="status_loading">लोड हो रहा है…</string>
+
+    <!-- Auth -->
+    <string name="auth_login_title">वापस स्वागत है</string>
+    <string name="auth_login_subtitle">अपनी सुगम्यता प्रोफ़ाइल और सहायक उपकरणों का उपयोग करने के लिए साइन इन करें।</string>
+    <string name="auth_register_title">नया खाता बनाएं</string>
+    <string name="auth_forgot_title">पासवर्ड रीसेट करें</string>
+    <string name="label_full_name">पूरा नाम</string>
+    <string name="label_email">ईमेल पता</string>
+    <string name="label_password">पासवर्ड</string>
+    <string name="label_confirm_password">पासवर्ड की पुष्टि करें</string>
+    <string name="action_sign_in">साइन इन करें</string>
+    <string name="action_create_account">खाता बनाएं</string>
+    <string name="action_forgot_password">पासवर्ड भूल गए?</string>
+    <string name="action_sign_out">साइन आउट</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_greeting">नमस्ते, %1$s</string>
+    <string name="dashboard_greeting_default">नमस्ते</string>
+    <string name="section_active_tools">सक्रिय सहायक उपकरण</string>
+    <string name="module_vision_title">विज़न असिस्ट (OCR)</string>
+    <string name="module_vision_desc">प्रिंटेड टेक्स्ट को कैमरे से पढ़ें और आवाज़ में सुनें</string>
+    <string name="action_open_vision">विज़न असिस्ट खोलें</string>
+    <string name="module_a11y_settings_title">सुगम्यता सेटिंग्स</string>
+    <string name="module_a11y_settings_desc">भाषा, कॉन्ट्रास्ट, टेक्स्ट आकार, आवाज़ और कंपन प्राथमिकताएं बदलें</string>
+
+    <!-- Languages -->
+    <string name="lang_system">डिवाइस डिफ़ॉल्ट</string>
+    <string name="lang_english">अंग्रेज़ी (English)</string>
+    <string name="lang_hindi">हिन्दी</string>
+    <string name="lang_telugu">तेलुगु (తెలుగు)</string>
+    <string name="lang_spanish">स्पैनिश</string>
+    <string name="lang_french">फ़्रेंच</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_step1">SenseConnect आपकी सुगम्यता आवश्यकताओं में कैसे सहायता कर सकता है?</string>
+    <string name="onboarding_subtitle_step1">जो भी लागू हो चुनें। आपकी पसंद इस डिवाइस पर निजी रूप से सहेजी जाती है।</string>
+    <string name="onboarding_consent_title">गोपनीयता और सहमति</string>
+    <string name="onboarding_consent_checkbox">मैं SenseConnect को व्यक्तिगत बनाने के लिए अपनी सुगम्यता प्राथमिकताएं स्थानीय रूप से सहेजने की सहमति देता/देती हूँ</string>
+    <string name="onboarding_title_step2">अपना अनुभव व्यक्तिगत बनाएं</string>
+    <string name="onboarding_title_step3">समीक्षा और पुष्टि करें</string>
+    <string name="action_next">आगे बढ़ें</string>
+    <string name="action_complete_setup">सहेजें और SenseConnect खोलें</string>
+    <string name="disability_blind_title">दृष्टिबाधिता / कम दृष्टि</string>
+    <string name="disability_deaf_title">बधिरता / कम सुनाई देना</string>
+    <string name="disability_speech_title">वाक् अक्षमता</string>
+    <string name="disability_mobility_title">गतिशीलता / शारीरिक अक्षमता</string>
+    <string name="disability_deafblind_title">बधिर-दृष्टिबाधिता</string>
+    <string name="disability_cognitive_title">संज्ञानात्मक / सीखने की आवश्यकताएं</string>
+    <string name="disability_other_title">अन्य सुगम्यता आवश्यकताएं</string>
+    <string name="disability_prefer_not_title">बताना नहीं चाहते</string>
+
+    <!-- R1 Obstacle -->
+    <string name="obstacle_title">बाधा पहचान और नेविगेशन</string>
+    <string name="obstacle_subtitle">आवाज़ और कंपन मार्गदर्शन के साथ दूरी और दिशा चेतावनी</string>
+    <string name="action_open_obstacle">बाधा सहायक खोलें</string>
+    <string name="obstacle_direction_left">बाईं ओर</string>
+    <string name="obstacle_direction_center">सामने</string>
+    <string name="obstacle_direction_right">दाईं ओर</string>
+    <string name="obstacle_zone_clear">रास्ता साफ़ है</string>
+    <string name="obstacle_zone_caution">सावधान — बाधा पास आ रही है</string>
+    <string name="obstacle_zone_warning">चेतावनी — धीमे चलें</string>
+    <string name="obstacle_zone_danger">रुकें — तुरंत सामने बाधा है</string>
+    <string name="obstacle_alert_clear">रास्ता साफ़ है, दूरी %1$d सेंटीमीटर।</string>
+    <string name="obstacle_alert_caution">सावधान। %1$s %2$d सेंटीमीटर पर बाधा है।</string>
+    <string name="obstacle_alert_warning">चेतावनी। %1$s %2$d सेंटीमीटर पर बाधा है। %3$s मुड़ें।</string>
+    <string name="obstacle_alert_danger">रुकें! %1$s %2$d सेंटीमीटर पर तुरंत बाधा है। सावधानी से %3$s हटें।</string>
+    <string name="obstacle_suggest_right">दाईं ओर</string>
+    <string name="obstacle_suggest_left">बाईं ओर</string>
+    <string name="obstacle_suggest_stop">पीछे हटकर रुकें</string>
+    <string name="obstacle_trigger_alert_btn">वर्तमान मार्गदर्शन सुनें</string>
+
+    <!-- R2 Communication -->
+    <string name="comm_title">संचार सेतु</string>
+    <string name="comm_subtitle">स्पीच-टू-टेक्स्ट, टेक्स्ट-टू-स्पीच और दृश्य संकेत कार्ड</string>
+    <string name="action_open_comm">संचार खोलें</string>
+    <string name="comm_tab_stt">आवाज़ से टेक्स्ट</string>
+    <string name="comm_tab_tts">टेक्स्ट से आवाज़</string>
+    <string name="comm_tab_sign">संकेत कार्ड</string>
+    <string name="comm_stt_start">सुनना शुरू करें</string>
+    <string name="comm_stt_stop">सुनना बंद करें</string>
+    <string name="comm_tts_speak_btn">ज़ोर से बोलें</string>
+    <string name="comm_tts_show_large_btn">बड़ी स्क्रीन में दिखाएं</string>
+    <string name="sign_help_title">सहायता चाहिए</string>
+    <string name="sign_help_spoken">कृपया मेरी सहायता करें।</string>
+    <string name="sign_deaf_title">मुझे कम सुनाई देता है</string>
+    <string name="sign_deaf_spoken">मुझे सुनने में कठिनाई होती है। कृपया धीरे बोलें या यहाँ लिखें।</string>
+    <string name="sign_speech_title">मैं टेक्स्ट-टू-स्पीच उपयोग करता हूँ</string>
+    <string name="sign_speech_spoken">मैं इस ऐप के माध्यम से संवाद करता हूँ।</string>
+    <string name="sign_emergency_title">चिकित्सा आपातकाल</string>
+    <string name="sign_emergency_spoken">यह चिकित्सा आपातकाल है। कृपया मेरे आपातकालीन संपर्क को तुरंत कॉल करें।</string>
+
+    <!-- R3 SOS -->
+    <string name="sos_title">आपातकालीन SOS</string>
+    <string name="sos_subtitle">विश्वसनीय संपर्क, वैकल्पिक GPS लोकेशन और 5 सेकंड काउंटडाउन</string>
+    <string name="action_open_sos">आपातकालीन SOS खोलें</string>
+    <string name="sos_trigger_btn">SOS काउंटडाउन शुरू करें (5 सेकंड)</string>
+    <string name="sos_cancel_btn">SOS रद्द करें</string>
+    <string name="sos_add_contact_btn">आपातकालीन संपर्क जोड़ें</string>
+    <string name="sos_location_switch">SOS संदेश में GPS लोकेशन शामिल करें</string>
+    <string name="sos_cancelled_msg">SOS काउंटडाउन रद्द कर दिया गया।</string>
+
+    <!-- R4 RBAC -->
+    <string name="role_section_title">एक्सेस भूमिका और गोपनीयता सुरक्षा</string>
+    <string name="role_primary_title">मुख्य उपयोगकर्ता (पूर्ण सहायक एक्सेस)</string>
+    <string name="role_caregiver_title">देखभालकर्ता / सहयोगी (सीमित गोपनीयता मोड)</string>
+    <string name="role_switch_button">एक्सेस भूमिका बदलें</string>
+    <string name="rbac_denied_title">एक्सेस भूमिका द्वारा प्रतिबंधित</string>
+
+    <!-- Vision & Settings -->
+    <string name="vision_title">विज़न असिस्ट</string>
+    <string name="action_capture_text">टेक्स्ट कैप्चर करें</string>
+    <string name="action_read_aloud">ज़ोर से पढ़ें</string>
+    <string name="action_stop_reading">रुकें</string>
+    <string name="a11y_settings_title">सुगम्यता सेटिंग्स</string>
+    <string name="pref_high_contrast">उच्च कॉन्ट्रास्ट मोड</string>
+    <string name="pref_text_size_label">टेक्स्ट आकार</string>
+    <string name="pref_language_label">पसंदीदा भाषा (UI और आवाज़)</string>
+    <string name="pref_voice_assistance">आवाज़ सहायता और मार्गदर्शन</string>
+    <string name="pref_haptic_feedback">कंपन / हैप्टिक प्रतिक्रिया</string>
+    <string name="pref_simplified_ui">सरल इंटरफ़ेस</string>
+
+    <!-- AI Voice Assistant -->
+    <string name="ai_title">AI वॉइस असिस्टेंट</string>
+    <string name="ai_subtitle">दस्तावेज़ पढ़ने, बाधा नेविगेशन, या सेटिंग्स बदलने के लिए स्वाभाविक रूप से बोलें</string>
+    <string name="action_open_ai_assistant">वॉइस असिस्टेंट खोलें</string>
+    <string name="ai_state_idle">तैयार। बोलना शुरू करें पर टैप करें और बताएं कि मैं कैसे मदद कर सकता हूँ।</string>
+    <string name="ai_state_listening">सुन रहा हूँ… कृपया स्पष्ट बोलें।</string>
+    <string name="ai_state_thinking">सोच रहा हूँ…</string>
+    <string name="ai_state_speaking">उत्तर बोल रहा हूँ…</string>
+    <string name="ai_state_confirm">आगे बढ़ने से पहले पुष्टि आवश्यक है।</string>
+    <string name="ai_btn_start_speaking">बोलना शुरू करें</string>
+    <string name="ai_btn_stop_listening">सुनना बंद करें</string>
+    <string name="ai_btn_mute">आवाज़ म्यूट करें</string>
+    <string name="ai_btn_unmute">आवाज़ चालू करें</string>
+    <string name="ai_btn_cancel">रद्द करें</string>
+    <string name="ai_btn_confirm_action">पुष्टि करें</string>
+    <string name="ai_btn_cancel_action">कार्रवाई रद्द करें</string>
+    <string name="ai_action_cancelled">कार्रवाई रद्द कर दी गई।</string>
+</resources>

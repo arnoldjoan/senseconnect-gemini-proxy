@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SenseConnect</string>
+    <string name="app_tagline">మీ వ్యక్తిగత అందుబాటు సహాయకుడు</string>
+
+    <!-- Common -->
+    <string name="action_back">వెనుకకు</string>
+    <string name="action_cancel">రద్దు చేయి</string>
+    <string name="action_save">సేవ్ చేయి</string>
+    <string name="action_done">పూర్తయింది</string>
+    <string name="action_close">మూసివేయి</string>
+    <string name="action_retry">మళ్ళీ ప్రయత్నించండి</string>
+    <string name="action_open_settings">సెట్టింగ్‌లు తెరవండి</string>
+    <string name="status_loading">లోడ్ అవుతోంది…</string>
+
+    <!-- Auth -->
+    <string name="auth_login_title">తిరిగి స్వాగతం</string>
+    <string name="auth_login_subtitle">మీ వ్యక్తిగత అందుబాటు ప్రొఫైల్ మరియు సహాయ సాధనాలను ఉపయోగించడానికి సైన్ ఇన్ చేయండి.</string>
+    <string name="auth_register_title">కొత్త ఖాతా సృష్టించండి</string>
+    <string name="auth_forgot_title">పాస్‌వర్డ్ రీసెట్ చేయండి</string>
+    <string name="label_full_name">పూర్తి పేరు</string>
+    <string name="label_email">ఇమెయిల్ చిరునామా</string>
+    <string name="label_password">పాస్‌వర్డ్</string>
+    <string name="label_confirm_password">పాస్‌వర్డ్ నిర్ధారించండి</string>
+    <string name="action_sign_in">సైన్ ఇన్</string>
+    <string name="action_create_account">ఖాతా సృష్టించండి</string>
+    <string name="action_forgot_password">పాస్‌వర్డ్ మర్చిపోయారా?</string>
+    <string name="action_sign_out">సైన్ అవుట్</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_greeting">నమస్కారం, %1$s</string>
+    <string name="dashboard_greeting_default">నమస్కారం</string>
+    <string name="section_active_tools">క్రియాశీల సహాయ సాధనాలు</string>
+    <string name="module_vision_title">విజన్ అసిస్ట్ (OCR)</string>
+    <string name="module_vision_desc">కెమెరా ద్వారా ముద్రిత పాఠ్యాన్ని చదివి వినిపించండి</string>
+    <string name="action_open_vision">విజన్ అసిస్ట్ తెరవండి</string>
+    <string name="module_a11y_settings_title">అందుబాటు సెట్టింగ్‌లు</string>
+    <string name="module_a11y_settings_desc">భాష, కాంట్రాస్ట్, అక్షర పరిమాణం, వాయిస్ మరియు వైబ్రేషన్ మార్చండి</string>
+
+    <!-- Languages -->
+    <string name="lang_system">పరికరం డిఫాల్ట్</string>
+    <string name="lang_english">ఇంగ్లీష్ (English)</string>
+    <string name="lang_hindi">హిందీ (हिन्दी)</string>
+    <string name="lang_telugu">తెలుగు</string>
+    <string name="lang_spanish">స్పానిష్</string>
+    <string name="lang_french">ఫ్రెంచ్</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_step1">SenseConnect మీ అందుబాటు అవసరాలకు ఎలా సహాయపడగలదు?</string>
+    <string name="onboarding_subtitle_step1">వర్తించేవన్నీ ఎంచుకోండి. మీ ఎంపికలు ఈ పరికరంలో గోప్యంగా సేవ్ అవుతాయి.</string>
+    <string name="onboarding_consent_title">గోప్యత మరియు సమ్మతి</string>
+    <string name="onboarding_consent_checkbox">SenseConnect ను వ్యక్తిగతీకరించడానికి నా అందుబాటు ప్రాధాన్యతలను స్థానికంగా సేవ్ చేయడానికి నేను అంగీకరిస్తున్నాను</string>
+    <string name="onboarding_title_step2">మీ అనుభవాన్ని వ్యక్తిగతీకరించండి</string>
+    <string name="onboarding_title_step3">సమీక్షించి నిర్ధారించండి</string>
+    <string name="action_next">కొనసాగించు</string>
+    <string name="action_complete_setup">సేవ్ చేసి SenseConnect తెరవండి</string>
+    <string name="disability_blind_title">అంధత్వం / తక్కువ దృష్టి</string>
+    <string name="disability_deaf_title">చెవుడు / తక్కువ వినికిడి</string>
+    <string name="disability_speech_title">మాట లోపం</string>
+    <string name="disability_mobility_title">కదలిక / శారీరక వైకల్యం</string>
+    <string name="disability_deafblind_title">చెవుడు మరియు అంధత్వం</string>
+    <string name="disability_cognitive_title">జ్ఞానాత్మక / అభ్యాస అవసరాలు</string>
+    <string name="disability_other_title">ఇతర అందుబాటు అవసరాలు</string>
+    <string name="disability_prefer_not_title">చెప్పకూడదని అనుకుంటున్నాను</string>
+
+    <!-- R1 Obstacle -->
+    <string name="obstacle_title">అడ్డంకి గుర్తింపు &amp; నావిగేషన్</string>
+    <string name="obstacle_subtitle">వాయిస్ మరియు వైబ్రేషన్ మార్గదర్శకత్వంతో దూరం మరియు దిశ హెచ్చరికలు</string>
+    <string name="action_open_obstacle">అడ్డంకి సహాయకుడు తెరవండి</string>
+    <string name="obstacle_direction_left">ఎడమవైపు</string>
+    <string name="obstacle_direction_center">ముందు</string>
+    <string name="obstacle_direction_right">కుడివైపు</string>
+    <string name="obstacle_zone_clear">దారి ఖాళీగా ఉంది</string>
+    <string name="obstacle_zone_caution">జాగ్రత్త — అడ్డంకి దగ్గరలో ఉంది</string>
+    <string name="obstacle_zone_warning">హెచ్చరిక — నెమ్మదించండి</string>
+    <string name="obstacle_zone_danger">ఆగండి — తక్షణ అడ్డంకి ఉంది</string>
+    <string name="obstacle_alert_clear">ముందు దారి ఖాళీగా ఉంది, దూరం %1$d సెంటీమీటర్లు.</string>
+    <string name="obstacle_alert_caution">జాగ్రత్త. %1$s %2$d సెంటీమీటర్ల దూరంలో అడ్డంకి ఉంది.</string>
+    <string name="obstacle_alert_warning">హెచ్చరిక. %1$s %2$d సెంటీమీటర్ల దూరంలో అడ్డంకి ఉంది. %3$s తిరగండి.</string>
+    <string name="obstacle_alert_danger">ఆగండి! %1$s %2$d సెంటీమీటర్ల దూరంలో తక్షణ అడ్డంకి ఉంది. జాగ్రత్తగా %3$s కదలండి.</string>
+    <string name="obstacle_suggest_right">కుడివైపుకు</string>
+    <string name="obstacle_suggest_left">ఎడమవైపుకు</string>
+    <string name="obstacle_suggest_stop">వెనుకకు ఆగండి</string>
+    <string name="obstacle_trigger_alert_btn">ప్రస్తుత మార్గదర్శనం వినండి</string>
+
+    <!-- R2 Communication -->
+    <string name="comm_title">కమ్యూనికేషన్ వంతెన</string>
+    <string name="comm_subtitle">స్పీచ్-టు-టెక్స్ట్, టెక్స్ట్-టు-స్పీచ్ మరియు దృశ్య సంకేత కార్డులు</string>
+    <string name="action_open_comm">కమ్యూనికేషన్ తెరవండి</string>
+    <string name="comm_tab_stt">మాట నుండి టెక్స్ట్</string>
+    <string name="comm_tab_tts">టెక్స్ట్ నుండి మాట</string>
+    <string name="comm_tab_sign">సంకేత కార్డులు</string>
+    <string name="comm_stt_start">వినడం ప్రారంభించు</string>
+    <string name="comm_stt_stop">వినడం ఆపు</string>
+    <string name="comm_tts_speak_btn">గట్టిగా చదువు</string>
+    <string name="comm_tts_show_large_btn">పెద్ద స్క్రీన్‌లో చూపించు</string>
+    <string name="sign_help_title">సహాయం కావాలి</string>
+    <string name="sign_help_spoken">దయచేసి నాకు సహాయం చేయండి.</string>
+    <string name="sign_deaf_title">నాకు వినికిడి తక్కువగా ఉంది</string>
+    <string name="sign_deaf_spoken">నాకు వినడంలో ఇబ్బంది ఉంది. దయచేసి నెమ్మదిగా మాట్లాడండి లేదా ఇక్కడ టైప్ చేయండి.</string>
+    <string name="sign_speech_title">నేను టెక్స్ట్-టు-స్పీచ్ ఉపయోగిస్తాను</string>
+    <string name="sign_speech_spoken">నేను ఈ యాప్ ద్వారా మాట్లాడతాను.</string>
+    <string name="sign_emergency_title">వైద్య అత్యవసర పరిస్థితి</string>
+    <string name="sign_emergency_spoken">ఇది వైద్య అత్యవసర పరిస్థితి. దయచేసి నా అత్యవసర సంప్రదింపు నంబర్‌కు వెంటనే కాల్ చేయండి.</string>
+
+    <!-- R3 SOS -->
+    <string name="sos_title">అత్యవసర SOS</string>
+    <string name="sos_subtitle">విశ్వసనీయ సంప్రదింపులు, GPS లొకేషన్ భాగస్వామ్యం మరియు 5 సెకన్ల కౌంట్‌డౌన్</string>
+    <string name="action_open_sos">అత్యవసర SOS తెరవండి</string>
+    <string name="sos_trigger_btn">SOS కౌంట్‌డౌన్ ప్రారంభించు (5 సెకన్లు)</string>
+    <string name="sos_cancel_btn">SOS రద్దు చేయి</string>
+    <string name="sos_add_contact_btn">అత్యవసర సంప్రదింపు జోడించు</string>
+    <string name="sos_location_switch">SOS సందేశంలో GPS లొకేషన్ చేర్చండి</string>
+    <string name="sos_cancelled_msg">SOS కౌంట్‌డౌన్ రద్దు చేయబడింది.</string>
+
+    <!-- R4 RBAC -->
+    <string name="role_section_title">యాక్సెస్ పాత్ర మరియు గోప్యతా రక్షణ</string>
+    <string name="role_primary_title">ప్రధాన వినియోగదారు (పూర్తి సహాయ యాక్సెస్)</string>
+    <string name="role_caregiver_title">సంరక్షకుడు (పరిమిత గోప్యతా మోడ్)</string>
+    <string name="role_switch_button">యాక్సెస్ పాత్ర మార్చండి</string>
+    <string name="rbac_denied_title">యాక్సెస్ పాత్ర ద్వారా పరిమితం చేయబడింది</string>
+
+    <!-- Vision & Settings -->
+    <string name="vision_title">విజన్ అసిస్ట్</string>
+    <string name="action_capture_text">టెక్స్ట్ క్యాప్చర్ చేయి</string>
+    <string name="action_read_aloud">గట్టిగా చదువు</string>
+    <string name="action_stop_reading">ఆపు</string>
+    <string name="a11y_settings_title">అందుబాటు సెట్టింగ్‌లు</string>
+    <string name="pref_high_contrast">అధిక కాంట్రాస్ట్ మోడ్</string>
+    <string name="pref_text_size_label">అక్షర పరిమాణం</string>
+    <string name="pref_language_label">ఇష్టమైన భాష (UI మరియు వాయిస్)</string>
+    <string name="pref_voice_assistance">వాయిస్ సహాయం &amp; మార్గదర్శనం</string>
+    <string name="pref_haptic_feedback">వైబ్రేషన్ / హాప్టిక్ ఫీడ్‌బ్యాక్</string>
+    <string name="pref_simplified_ui">సరళీకృత ఇంటర్‌ఫేస్</string>
+
+    <!-- AI Voice Assistant -->
+    <string name="ai_title">AI వాయిస్ అసిస్టెంట్</string>
+    <string name="ai_subtitle">పత్రాలు చదవడానికి, అడ్డంకి నావిగేషన్ లేదా సెట్టింగ్‌లు మార్చడానికి సహజంగా మాట్లాడండి</string>
+    <string name="action_open_ai_assistant">వాయిస్ అసిస్టెంట్ తెరవండి</string>
+    <string name="ai_state_idle">సిద్ధంగా ఉంది. మాట్లాడటం ప్రారంభించు నొక్కి మీకు ఏ సహాయం కావాలో చెప్పండి.</string>
+    <string name="ai_state_listening">వింటున్నాను… స్పష్టంగా మాట్లాడండి.</string>
+    <string name="ai_state_thinking">ఆలోచిస్తున్నాను…</string>
+    <string name="ai_state_speaking">సమాధానం చదువుతున్నాను…</string>
+    <string name="ai_state_confirm">కొనసాగించే ముందు నిర్ధారణ అవసరం.</string>
+    <string name="ai_btn_start_speaking">మాట్లాడటం ప్రారంభించు</string>
+    <string name="ai_btn_stop_listening">వినడం ఆపు</string>
+    <string name="ai_btn_mute">వాయిస్ మ్యూట్ చేయి</string>
+    <string name="ai_btn_unmute">వాయిస్ ఆన్ చేయి</string>
+    <string name="ai_btn_cancel">రద్దు చేయి</string>
+    <string name="ai_btn_confirm_action">నిర్ధారించు</string>
+    <string name="ai_btn_cancel_action">చర్య రద్దు చేయి</string>
+    <string name="ai_action_cancelled">చర్య రద్దు చేయబడింది.</string>
+</resources>

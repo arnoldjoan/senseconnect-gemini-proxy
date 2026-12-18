@@ -1,0 +1,99 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base Light Application Theme -->
+    <style name="Base.Theme.SenseConnect" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/sc_primary</item>
+        <item name="colorOnPrimary">@color/sc_on_primary</item>
+        <item name="colorPrimaryContainer">@color/sc_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/sc_on_primary_container</item>
+
+        <item name="colorSecondary">@color/sc_secondary</item>
+        <item name="colorOnSecondary">@color/sc_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/sc_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/sc_on_secondary_container</item>
+
+        <item name="android:colorBackground">@color/sc_background</item>
+        <item name="colorSurface">@color/sc_surface</item>
+        <item name="colorOnSurface">@color/sc_on_surface</item>
+        <item name="colorSurfaceVariant">@color/sc_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/sc_on_surface_variant</item>
+        <item name="colorOutline">@color/sc_outline</item>
+        <item name="colorOutlineVariant">@color/sc_outline_subtle</item>
+
+        <item name="colorError">@color/sc_error</item>
+        <item name="colorErrorContainer">@color/sc_error_container</item>
+        <item name="colorOnErrorContainer">@color/sc_on_error_container</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="Theme.SenseConnect" parent="Base.Theme.SenseConnect" />
+
+    <!-- High Contrast Accessibility Overlay (Dark background, yellow accent, crisp white text) -->
+    <style name="ThemeOverlay.SenseConnect.HighContrast" parent="ThemeOverlay.Material3.Dark">
+        <item name="colorPrimary">@color/sc_hc_primary</item>
+        <item name="colorOnPrimary">@color/sc_hc_on_primary</item>
+        <item name="colorPrimaryContainer">@color/sc_hc_surface_variant</item>
+        <item name="colorOnPrimaryContainer">@color/sc_hc_primary</item>
+
+        <item name="colorSecondary">@color/sc_hc_primary</item>
+        <item name="colorOnSecondary">@color/sc_hc_on_primary</item>
+
+        <item name="android:colorBackground">@color/sc_hc_background</item>
+        <item name="colorSurface">@color/sc_hc_surface</item>
+        <item name="colorOnSurface">@color/sc_hc_on_surface</item>
+        <item name="colorSurfaceVariant">@color/sc_hc_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/sc_hc_on_surface_variant</item>
+        <item name="colorOutline">@color/sc_hc_outline</item>
+        <item name="colorOutlineVariant">@color/sc_hc_outline</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- Accessible Reusable Component Styles -->
+    <style name="Widget.SenseConnect.PrimaryButton" parent="Widget.Material3.Button">
+        <item name="android:minHeight">@dimen/sc_touch_target_large</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">@dimen/sc_corner_md</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+
+    <style name="Widget.SenseConnect.OutlinedButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">@dimen/sc_touch_target_large</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">@dimen/sc_corner_md</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+
+    <style name="Widget.SenseConnect.TextButton" parent="Widget.Material3.Button.TextButton">
+        <item name="android:minHeight">@dimen/sc_touch_target_min</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Widget.SenseConnect.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">@dimen/sc_corner_lg</item>
+        <item name="cardElevation">1dp</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="strokeColor">?attr/colorOutlineVariant</item>
+        <item name="cardBackgroundColor">?attr/colorSurface</item>
+    </style>
+
+    <style name="TextAppearance.SenseConnect.ScreenTitle" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.SenseConnect.SectionTitle" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.SenseConnect.Body" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+</resources>

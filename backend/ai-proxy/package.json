@@ -1,0 +1,12 @@
+{
+  "name": "senseconnect-ai-proxy",
+  "version": "1.0.0",
+  "description": "Secure backend proxy keeping Gemini API credentials out of the SenseConnect Android APK.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

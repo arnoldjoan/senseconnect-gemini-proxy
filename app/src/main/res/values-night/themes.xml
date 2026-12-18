@@ -1,0 +1,24 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base Dark Application Theme -->
+    <style name="Base.Theme.SenseConnect" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/sc_primary_dark</item>
+        <item name="colorOnPrimary">@color/sc_on_primary_dark</item>
+        <item name="colorPrimaryContainer">@color/sc_primary_container_dark</item>
+        <item name="colorOnPrimaryContainer">@color/sc_on_primary_container_dark</item>
+
+        <item name="colorSecondary">@color/sc_secondary_dark</item>
+        <item name="colorOnSecondary">@color/sc_on_secondary_dark</item>
+
+        <item name="android:colorBackground">@color/sc_background_dark</item>
+        <item name="colorSurface">@color/sc_surface_dark</item>
+        <item name="colorOnSurface">@color/sc_on_surface_dark</item>
+        <item name="colorSurfaceVariant">@color/sc_surface_variant_dark</item>
+        <item name="colorOnSurfaceVariant">@color/sc_on_surface_variant_dark</item>
+        <item name="colorOutline">@color/sc_outline_dark</item>
+        <item name="colorOutlineVariant">@color/sc_outline_dark</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

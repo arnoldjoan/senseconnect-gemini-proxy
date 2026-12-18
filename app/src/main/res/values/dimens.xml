@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="sc_screen_padding">20dp</dimen>
+    <dimen name="sc_card_padding">18dp</dimen>
+    <dimen name="sc_spacing_xs">4dp</dimen>
+    <dimen name="sc_spacing_sm">8dp</dimen>
+    <dimen name="sc_spacing_md">14dp</dimen>
+    <dimen name="sc_spacing_lg">20dp</dimen>
+    <dimen name="sc_spacing_xl">28dp</dimen>
+    <dimen name="sc_corner_sm">10dp</dimen>
+    <dimen name="sc_corner_md">14dp</dimen>
+    <dimen name="sc_corner_lg">18dp</dimen>
+    <dimen name="sc_touch_target_min">48dp</dimen>
+    <dimen name="sc_touch_target_large">56dp</dimen>
+</resources>

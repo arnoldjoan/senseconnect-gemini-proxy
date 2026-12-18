@@ -1,0 +1,537 @@
+<resources>
+    <string name="app_name">SenseConnect</string>
+    <string name="app_tagline">Your personalized accessibility companion</string>
+
+    <!-- Common -->
+    <string name="action_back">Back</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_done">Done</string>
+    <string name="action_close">Close</string>
+    <string name="action_retry">Try again</string>
+    <string name="action_open_settings">Open Settings</string>
+    <string name="status_loading">Loading…</string>
+
+    <!-- Firebase Setup Banner & Dialog -->
+    <string name="firebase_not_configured_title">Firebase setup required</string>
+    <string name="firebase_not_configured_body">Add your google-services.json file to app/ and enable Email/Password sign-in in Firebase Console to activate authentication.</string>
+    <string name="firebase_view_setup">View Setup Steps</string>
+    <string name="firebase_setup_dialog_title">Connect Firebase Authentication</string>
+    <string name="firebase_setup_dialog_message">1. Open Firebase Console and create or select your project.\n\n2. Add an Android app with package name:\ncom.senseconnect.app\n\n3. Enable Authentication → Sign-in method → Email/Password.\n\n4. Download google-services.json and place it in:\napp/google-services.json\n\n5. Sync Gradle and rebuild the app.\n\nNo credentials are hardcoded in this app. Once google-services.json is present, the Gradle plugin activates automatically.</string>
+
+    <!-- Authentication -->
+    <string name="auth_login_title">Welcome back</string>
+    <string name="auth_login_subtitle">Sign in to access your personalized accessibility profile and assistive tools.</string>
+    <string name="auth_register_title">Create your account</string>
+    <string name="auth_register_subtitle">Set up SenseConnect to save your accessibility preferences and scan history.</string>
+    <string name="auth_forgot_title">Reset password</string>
+    <string name="auth_forgot_subtitle">Enter your account email and we will send you a secure password reset link.</string>
+
+    <string name="label_full_name">Full name</string>
+    <string name="label_email">Email address</string>
+    <string name="label_password">Password</string>
+    <string name="label_confirm_password">Confirm password</string>
+
+    <string name="action_sign_in">Sign In</string>
+    <string name="action_create_account">Create Account</string>
+    <string name="action_send_reset_link">Send Reset Link</string>
+    <string name="action_forgot_password">Forgot password?</string>
+    <string name="action_go_to_register">New to SenseConnect? Create account</string>
+    <string name="action_go_to_login">Already have an account? Sign in</string>
+    <string name="action_back_to_login">Back to Sign In</string>
+    <string name="action_signing_in">Signing in…</string>
+    <string name="action_creating_account">Creating account…</string>
+    <string name="action_sending_reset">Sending reset email…</string>
+
+    <string name="error_name_required">Please enter your full name.</string>
+    <string name="error_name_too_short">Name must be at least 2 characters.</string>
+    <string name="error_email_required">Please enter your email address.</string>
+    <string name="error_email_invalid">Please enter a valid email address.</string>
+    <string name="error_password_required">Please enter a password.</string>
+    <string name="error_password_too_short">Password must be at least 8 characters.</string>
+    <string name="error_password_strength">Include at least one letter and one number.</string>
+    <string name="error_confirm_password_required">Please confirm your password.</string>
+    <string name="error_password_mismatch">Passwords do not match.</string>
+
+    <string name="auth_register_success">Account created. A verification email has been sent to your inbox.</string>
+    <string name="auth_reset_success">If an account exists for %1$s, a password reset link has been sent. Please check your inbox and spam folder.</string>
+    <string name="auth_error_generic">Authentication could not be completed. Please try again.</string>
+    <string name="auth_error_network">No internet connection. Please check your network and try again.</string>
+    <string name="auth_error_invalid_credentials">Incorrect email or password. Please try again.</string>
+    <string name="auth_error_user_not_found">No account found for this email address.</string>
+    <string name="auth_error_user_disabled">This account has been disabled. Contact support.</string>
+    <string name="auth_error_email_in_use">An account with this email already exists.</string>
+    <string name="auth_error_weak_password">Password is too weak. Use at least 8 characters with letters and numbers.</string>
+    <string name="auth_error_too_many_requests">Too many attempts. Please wait a moment and try again.</string>
+    <string name="auth_error_operation_not_allowed">Email/Password sign-in is not enabled in Firebase Console.</string>
+
+    <!-- Dashboard (MainActivity) -->
+    <string name="dashboard_greeting">Hello, %1$s</string>
+    <string name="dashboard_greeting_default">Hello</string>
+    <string name="dashboard_cd_account">Open account and security settings</string>
+    <string name="pendant_card_eyebrow">ESP32 ASSISTIVE PENDANT</string>
+    <string name="pendant_status_pending">Awaiting firmware protocol</string>
+    <string name="pendant_status_detail">Real Bluetooth pairing will be enabled once your ESP32 service UUIDs and packet format are configured.</string>
+    <string name="action_pendant_requirements">View Integration Requirements</string>
+    <string name="pendant_dialog_title">ESP32 Pendant Integration</string>
+    <string name="pendant_dialog_message">Bluetooth integration is intentionally paused until your actual ESP32 firmware protocol is confirmed.\n\nDetails needed for Phase 5:\n• BLE (GATT) vs Classic BT (SPP)\n• Advertised device name\n• Service &amp; characteristic UUIDs\n• Packet format for distance, battery, and SOS button</string>
+
+    <string name="section_active_tools">Active Assistive Tools</string>
+    <string name="section_accessibility_prefs">Accessibility Profile</string>
+    <string name="section_upcoming_modules">Planned Modules</string>
+
+    <string name="module_vision_title">Vision Assist</string>
+    <string name="module_vision_desc">Full-resolution camera OCR with voice reading and scan history</string>
+    <string name="module_vision_badge">Ready</string>
+
+    <string name="prefs_card_summary">Changes save locally and persist offline for your account.</string>
+    <string name="pref_high_contrast">High contrast mode</string>
+    <string name="pref_high_contrast_desc">Yellow and white high-visibility palette on pure black</string>
+    <string name="pref_auto_read_ocr">Auto-read scanned text</string>
+    <string name="pref_auto_read_ocr_desc">Automatically speak OCR text right after capture</string>
+    <string name="pref_speech_rate">Voice reading speed</string>
+    <string name="pref_speech_rate_value">Current speed: %1$.1fx</string>
+    <string name="pref_saved_scans_count">Saved OCR scans: %1$d</string>
+
+    <string name="upcoming_note">These modules are scheduled for later phases and are not active yet.</string>
+    <string name="module_hearing_title">Hearing Assist</string>
+    <string name="module_hearing_desc">Live speech captions and sound awareness (Phase 4)</string>
+    <string name="module_comm_title">Communication</string>
+    <string name="module_comm_desc">Two-way phraseboard and speech bridge (Phase 4)</string>
+    <string name="module_obstacle_title">Obstacle Assist</string>
+    <string name="module_obstacle_desc">ESP32 distance alerts and haptic guidance (Phase 5)</string>
+    <string name="module_sos_title">SOS Emergency</string>
+    <string name="module_sos_desc">Countdown alert, GPS location, and pendant trigger (Phase 4–5)</string>
+
+    <!-- Account & Security -->
+    <string name="account_title">Account &amp; Security</string>
+    <string name="account_subtitle">Manage your SenseConnect sign-in and verification status.</string>
+    <string name="account_verified_badge">Email Verified</string>
+    <string name="account_unverified_badge">Email Not Verified</string>
+    <string name="account_last_sync">Session stored securely using Android Keystore.</string>
+    <string name="action_update_name">Update Display Name</string>
+    <string name="action_resend_verification">Resend Verification Email</string>
+    <string name="action_refresh_verification">Check Verification Status</string>
+    <string name="action_send_account_reset">Send Password Reset Email</string>
+    <string name="action_sign_out">Sign Out</string>
+    <string name="account_sign_out_title">Sign out of SenseConnect?</string>
+    <string name="account_sign_out_message">You will need to sign in again to access your dashboard. Your local accessibility profile stays safely on this device.</string>
+    <string name="account_name_updated">Display name updated.</string>
+    <string name="account_verification_sent">Verification email sent to %1$s.</string>
+    <string name="account_verification_confirmed">Your email address is verified.</string>
+    <string name="account_verification_still_pending">Your email is not verified yet. Please open the link in your inbox and try again.</string>
+
+    <!-- Vision Assist -->
+    <string name="vision_title">Vision Assist</string>
+    <string name="vision_subtitle">Capture printed text at full resolution and listen aloud</string>
+    <string name="vision_cd_preview">Captured image preview for text recognition</string>
+    <string name="vision_placeholder_result">Recognized text will appear here after you capture an image.</string>
+    <string name="vision_status_recognizing">Analyzing image for text…</string>
+    <string name="vision_status_no_text">No text detected. Try moving closer with steady lighting and capture again.</string>
+    <string name="vision_status_failed">Text recognition failed. Please try capturing again.</string>
+    <string name="vision_status_camera_error">Could not launch the camera. Please try again.</string>
+    <string name="vision_status_saved">Scan saved to local history.</string>
+    <string name="vision_tts_unavailable">Text-to-speech is not available on this device.</string>
+    <string name="vision_tts_initializing">Voice engine is still starting. Please try again in a moment.</string>
+    <string name="vision_tts_language_missing">English voice data is missing. Check device Text-to-Speech settings.</string>
+    <string name="vision_capture_first">Capture an image with text first.</string>
+    <string name="vision_copied">Recognized text copied to clipboard.</string>
+    <string name="vision_auto_read_switch">Auto-read text after capture</string>
+
+    <string name="action_capture_text">Capture Text</string>
+    <string name="action_read_aloud">Read Aloud</string>
+    <string name="action_stop_reading">Stop</string>
+    <string name="action_copy_text">Copy</string>
+    <string name="action_save_scan">Save Scan</string>
+    <string name="section_recognized_text">Recognized Text</string>
+
+    <string name="permission_camera_rationale_title">Camera permission needed</string>
+    <string name="permission_camera_rationale_message">Vision Assist uses your camera only when you tap Capture Text so it can read printed text aloud on your device. Images are not uploaded anywhere.</string>
+    <string name="permission_camera_denied_title">Camera access is disabled</string>
+    <string name="permission_camera_denied_message">Enable Camera permission in app settings to scan and read text with Vision Assist.</string>
+
+    <!-- Phase 3: Disability Types -->
+    <string name="disability_blind_title">Blindness / Low Vision</string>
+    <string name="disability_blind_desc">Voice-first navigation, TalkBack labels, Vision Assist OCR, high contrast, and scalable text</string>
+    <string name="disability_deaf_title">Deafness / Hard of Hearing</string>
+    <string name="disability_deaf_desc">Visual alerts, vibration feedback, and caption-ready workflows without audio-only instructions</string>
+    <string name="disability_speech_title">Speech Disability</string>
+    <string name="disability_speech_desc">Prominent text-to-speech communication tools and quick spoken messages</string>
+    <string name="disability_mobility_title">Mobility / Physical Disability</string>
+    <string name="disability_mobility_desc">Larger touch targets, reduced interaction steps, and optional voice guidance</string>
+    <string name="disability_deafblind_title">Deafblindness</string>
+    <string name="disability_deafblind_desc">TalkBack &amp; Braille-compatible labels, haptic alerts, high contrast, and simplified layout</string>
+    <string name="disability_cognitive_title">Cognitive / Learning Accessibility</string>
+    <string name="disability_cognitive_desc">Simplified dashboard, clear plain-language instructions, and reduced visual clutter</string>
+    <string name="disability_other_title">Other Accessibility Needs</string>
+    <string name="disability_other_desc">Customize contrast, text size, language, voice, and haptics to match your needs</string>
+    <string name="disability_prefer_not_title">Prefer Not to Specify</string>
+    <string name="disability_prefer_not_desc">Continue with a neutral dashboard and adjust individual settings anytime</string>
+
+    <!-- Phase 3: Languages & Interaction Modes -->
+    <string name="lang_system">Device default</string>
+    <string name="lang_english">English</string>
+    <string name="lang_hindi">Hindi</string>
+    <string name="lang_spanish">Spanish</string>
+    <string name="lang_french">French</string>
+
+    <string name="interaction_standard">Standard balanced</string>
+    <string name="interaction_standard_desc">Default visual and touch layout</string>
+    <string name="interaction_voice_first">Voice-first</string>
+    <string name="interaction_voice_first_desc">Emphasize spoken feedback and Vision Assist</string>
+    <string name="interaction_visual_alerts">Visual alerts</string>
+    <string name="interaction_visual_alerts_desc">High-visibility on-screen banners and vibration cues</string>
+    <string name="interaction_large_touch">Large touch controls</string>
+    <string name="interaction_large_touch_desc">Extra-tall buttons and wider spacing</string>
+    <string name="interaction_haptic_first">Haptic &amp; Braille-friendly</string>
+    <string name="interaction_haptic_first_desc">Vibration confirmation and clean screen-reader focus order</string>
+    <string name="interaction_simplified">Simplified</string>
+    <string name="interaction_simplified_desc">Fewer cards and clearer step-by-step guidance</string>
+
+    <!-- Phase 3: Onboarding Flow -->
+    <string name="onboarding_step_indicator">Step %1$d of %2$d</string>
+    <string name="onboarding_title_step1">How can SenseConnect best support your accessibility needs?</string>
+    <string name="onboarding_subtitle_step1">Select all that apply. Your choices stay private on this device and you can change them anytime.</string>
+    <string name="onboarding_consent_title">Privacy &amp; Consent</string>
+    <string name="onboarding_consent_body">SenseConnect does not require medical diagnoses. We store only the accessibility preferences you choose locally on this device to adapt the interface.</string>
+    <string name="onboarding_consent_checkbox">I consent to storing my accessibility preferences locally to personalize SenseConnect</string>
+    <string name="onboarding_error_consent">Please check the consent box to save your preferences.</string>
+    <string name="onboarding_error_selection">Please select at least one option, or choose Prefer Not to Specify.</string>
+    <string name="onboarding_selected_state">Selected</string>
+    <string name="onboarding_not_selected_state">Not selected</string>
+    <string name="onboarding_read_step">Read step aloud</string>
+
+    <string name="onboarding_title_step2">Personalize your experience</string>
+    <string name="onboarding_subtitle_step2">We pre-selected helpful defaults based on your choices. Adjust any option to fit how you prefer to use your phone.</string>
+    <string name="pref_language_label">Preferred language (for Text-to-Speech)</string>
+    <string name="pref_interaction_mode_label">Preferred interaction mode</string>
+    <string name="pref_text_size_label">Text size</string>
+    <string name="pref_text_size_preview">Preview: Clear, readable text helps everyone navigate confidently.</string>
+    <string name="text_size_normal">Normal</string>
+    <string name="text_size_large">Large</string>
+    <string name="text_size_xlarge">Extra Large</string>
+    <string name="text_size_max">Maximum</string>
+    <string name="pref_voice_assistance">Voice assistance &amp; guidance</string>
+    <string name="pref_voice_assistance_desc">Enable spoken dashboard guidance and TTS helper prompts</string>
+    <string name="pref_haptic_feedback">Vibration / haptic feedback</string>
+    <string name="pref_haptic_feedback_desc">Use vibration pulses for confirmations and alerts</string>
+    <string name="pref_simplified_ui">Simplified interface</string>
+    <string name="pref_simplified_ui_desc">Reduce visual clutter and highlight essential actions</string>
+    <string name="pref_screen_reader">Screen reader compatibility</string>
+    <string name="pref_screen_reader_desc">Optimize labels, live announcements, and TalkBack / Braille focus order</string>
+    <string name="action_test_vibration">Test Vibration</string>
+    <string name="haptic_test_done">Vibration test triggered.</string>
+    <string name="haptic_test_disabled">Enable vibration feedback first to test it.</string>
+    <string name="haptic_hardware_unavailable">Vibration hardware is not available on this device.</string>
+
+    <string name="onboarding_title_step3">Review &amp; confirm</string>
+    <string name="onboarding_subtitle_step3">Check your personalized accessibility setup below before entering SenseConnect.</string>
+    <string name="review_section_needs">Selected Accessibility Needs</string>
+    <string name="review_section_prefs">Interaction &amp; Display Preferences</string>
+    <string name="action_edit_needs">Edit Needs</string>
+    <string name="action_edit_prefs">Edit Preferences</string>
+    <string name="action_next">Continue</string>
+    <string name="action_complete_setup">Save &amp; Open SenseConnect</string>
+    <string name="onboarding_saved_toast">Accessibility profile saved.</string>
+    <string name="review_on">Enabled</string>
+    <string name="review_off">Off</string>
+    <string name="review_summary_line">%1$s: %2$s</string>
+    <string name="review_none_selected">None specified</string>
+    <string name="action_saving">Saving preferences…</string>
+
+    <!-- Phase 3: Personalized Dashboard & Guidance -->
+    <string name="guidance_general_title">Your personalized dashboard</string>
+    <string name="guidance_general_body">All tools below are tailored to your saved preferences. Adjust your profile anytime from Accessibility Settings.</string>
+    <string name="guidance_blind_title">Voice-first &amp; screen reader layout</string>
+    <string name="guidance_blind_body">Vision Assist and Spoken Guidance are prioritized at the top. Every control is labeled for TalkBack.</string>
+    <string name="guidance_deaf_title">Visual alerts &amp; vibration layout</string>
+    <string name="guidance_deaf_body">Important feedback is shown visually on screen with optional vibration pulses. No audio-only instructions are required.</string>
+    <string name="guidance_speech_title">Communication-first layout</string>
+    <string name="guidance_speech_body">Quick Speak is pinned at the top so you can type messages and have SenseConnect speak them aloud immediately.</string>
+    <string name="guidance_mobility_title">Large-target accessible layout</string>
+    <string name="guidance_mobility_body">Buttons and cards use extra-large touch targets and optional voice guidance to minimize effort.</string>
+    <string name="guidance_deafblind_title">Haptic &amp; Braille-compatible layout</string>
+    <string name="guidance_deafblind_body">Designed for TalkBack and Braille displays with vibration confirmations, simplified focus order, and high-visibility contrast.</string>
+    <string name="guidance_cognitive_title">Simplified, clear layout</string>
+    <string name="guidance_cognitive_body">Unnecessary clutter is hidden so you can focus on essential tools with plain, clear instructions.</string>
+
+    <string name="visual_alert_banner_title">Visual Alert Mode Active</string>
+    <string name="visual_alert_banner_body">SenseConnect displays important notices visually on screen and uses vibration pulses when enabled.</string>
+    <string name="braille_banner_title">TalkBack &amp; Braille Ready</string>
+    <string name="braille_banner_body">All cards use structured headings, state descriptions, and linear focus order for Braille displays.</string>
+
+    <string name="badge_ready">Ready</string>
+    <string name="badge_device">Device</string>
+    <string name="badge_personalize">Settings</string>
+    <string name="badge_planned">Planned</string>
+    <string name="badge_phase_4">Phase 4</string>
+    <string name="badge_phase_5">Phase 5</string>
+    <string name="badge_phase_4_5">Phase 4–5</string>
+
+    <string name="module_vision_desc_accessible">Capture printed text at full resolution and listen aloud with auto-read and TalkBack support</string>
+    <string name="action_open_vision">Open Vision Assist</string>
+
+    <string name="module_quick_speak_title">Quick Speak</string>
+    <string name="module_quick_speak_desc">Type any message or tap a quick phrase to speak it aloud using Text-to-Speech</string>
+    <string name="action_open_quick_speak">Open Quick Speak</string>
+    <string name="quick_speak_dialog_title">Quick Speak</string>
+    <string name="quick_speak_hint">Type what you would like to say</string>
+    <string name="quick_speak_action">Speak Aloud</string>
+    <string name="quick_speak_empty">Enter a message first.</string>
+    <string name="quick_phrase_help">I need assistance, please.</string>
+    <string name="quick_phrase_repeat">Could you please repeat that slowly?</string>
+    <string name="quick_phrase_write">Please write it down or show me on screen.</string>
+
+    <string name="module_voice_guide_title">Spoken Navigation Guide</string>
+    <string name="module_voice_guide_desc">Hear a spoken summary of your active tools and current accessibility mode</string>
+    <string name="action_hear_guidance">Hear Guide</string>
+    <string name="spoken_guidance_template">Welcome to SenseConnect, %1$s. %2$s. Your top active tool is %3$s. Use the Accessibility Settings card to change contrast, text size, language, or feedback preferences at any time.</string>
+
+    <string name="module_haptic_title">Vibration Alert Check</string>
+    <string name="module_haptic_desc">Test tactile confirmation and alert vibration patterns on this device</string>
+
+    <string name="module_system_a11y_title">Device Accessibility Settings</string>
+    <string name="module_system_a11y_desc">Open Android settings for TalkBack, magnification, captions, and display size</string>
+    <string name="module_system_a11y_desc_braille">Configure Android TalkBack, BrailleBack / Braille display, and vibration settings</string>
+    <string name="action_open_system_a11y">Open Android Settings</string>
+
+    <string name="module_a11y_settings_title">Accessibility Settings</string>
+    <string name="module_a11y_settings_desc">Update your selected needs, language, contrast, text size, voice, and vibration preferences</string>
+
+    <string name="dashboard_edit_prefs_button">Settings</string>
+    <string name="dashboard_spoken_guide_button">Guide</string>
+    <string name="dashboard_cd_spoken_guide">Hear spoken navigation guide for this screen</string>
+    <string name="dashboard_cd_a11y_settings">Open accessibility settings</string>
+
+    <!-- Phase 3: Accessibility Settings Activity -->
+    <string name="a11y_settings_title">Accessibility Settings</string>
+    <string name="a11y_settings_subtitle">Personalize how SenseConnect looks, speaks, and responds to your touch.</string>
+    <string name="a11y_settings_needs_heading">Your Accessibility Profile</string>
+    <string name="action_review_onboarding">Review / Update Needs</string>
+    <string name="a11y_settings_reset_title">Reset accessibility preferences?</string>
+    <string name="a11y_settings_reset_message">Display, voice, and interaction preferences will return to defaults. Your account, consent, and saved OCR scans will not be deleted.</string>
+    <string name="action_reset_prefs">Reset Preferences</string>
+    <string name="a11y_settings_reset_done">Accessibility preferences reset to defaults.</string>
+    <string name="a11y_settings_saved">Preferences saved.</string>
+    <string name="a11y_settings_apply_notice">Text size and high contrast updates apply immediately across SenseConnect.</string>
+    <string name="a11y_settings_system_shortcut">Open Android Accessibility Settings</string>
+    <string name="a11y_system_settings_unavailable">Could not open device accessibility settings.</string>
+    <string name="a11y_saved_scans_heading">Offline OCR History</string>
+
+    <!-- R5: Telugu Language -->
+    <string name="lang_telugu">Telugu (తెలుగు)</string>
+
+    <!-- R4: Role-Based Access Control & Privacy -->
+    <string name="role_section_title">Access Role &amp; Privacy Protection</string>
+    <string name="role_primary_title">Primary User (Full Assistive Access)</string>
+    <string name="role_primary_desc">Full access to Camera OCR, Obstacle Sensing, Microphone Speech, Location SOS, and profile edits.</string>
+    <string name="role_caregiver_title">Caregiver / Companion (Restricted Privacy Mode)</string>
+    <string name="role_caregiver_desc">Can view accessibility profile and emergency contacts. Blocked from camera, microphone, and live location.</string>
+    <string name="role_switch_button">Switch Access Role</string>
+    <string name="role_updated_message">Access role updated to %1$s.</string>
+    <string name="rbac_denied_title">Restricted by Access Role</string>
+    <string name="rbac_denied_camera">Camera access is disabled in Caregiver mode to protect privacy. Switch to Primary User in Account &amp; Security to use camera features.</string>
+    <string name="rbac_denied_microphone">Microphone access is disabled in Caregiver mode to protect privacy.</string>
+    <string name="rbac_denied_location">Live location and SOS triggering are disabled in Caregiver mode.</string>
+    <string name="rbac_denied_edit">Editing accessibility or emergency settings requires the Primary User role.</string>
+    <string name="privacy_notice_jit">Permissions for camera, microphone, location, and Bluetooth are requested only when you actively use that feature.</string>
+
+    <!-- R1: Obstacle Detection & Navigation -->
+    <string name="obstacle_title">Obstacle &amp; Navigation</string>
+    <string name="obstacle_subtitle">Distance and direction alerts with voice and haptic guidance</string>
+    <string name="action_open_obstacle">Open Obstacle Assist</string>
+    <string name="obstacle_mode_heading">Sensor Source</string>
+    <string name="obstacle_mode_hardware">Hardware (ESP32 BLE / Device Compass)</string>
+    <string name="obstacle_mode_simulation">Testable Simulation Mode (No Hardware)</string>
+    <string name="obstacle_hardware_notice">Hardware mode uses device compass heading and scans for a real BLE ESP32 pendant when Bluetooth permission is granted. Without an ESP32 pendant connected, hardware distance telemetry cannot be verified—use Simulation Mode to test alerts.</string>
+    <string name="obstacle_sim_notice">SIMULATED SENSOR INPUT: Testing obstacle distance, direction, voice, and haptic alerts without physical ESP32 hardware.</string>
+    <string name="obstacle_scan_ble">Scan BLE Pendant</string>
+    <string name="obstacle_stop_scan">Stop Scan</string>
+    <string name="obstacle_ble_status_idle">BLE Pendant: Not Connected</string>
+    <string name="obstacle_ble_status_scanning">BLE Pendant: Scanning nearby devices…</string>
+    <string name="obstacle_ble_status_connecting">BLE Pendant: Connecting…</string>
+    <string name="obstacle_ble_status_connected">BLE Pendant: Connected (%1$s)</string>
+    <string name="obstacle_ble_status_unavailable">Bluetooth is off or unavailable on this device.</string>
+    <string name="obstacle_ble_permission_needed">Bluetooth permission is required only when scanning for a pendant.</string>
+    <string name="obstacle_ble_no_devices">No compatible ESP32 SenseConnect pendant found nearby.</string>
+    <string name="obstacle_compass_label">Heading: %1$s (%2$d°)</string>
+    <string name="obstacle_compass_unavailable">Compass sensor unavailable on this device.</string>
+    <string name="obstacle_distance_label">Distance: %1$d cm</string>
+    <string name="obstacle_direction_left">Left</string>
+    <string name="obstacle_direction_center">Ahead</string>
+    <string name="obstacle_direction_right">Right</string>
+    <string name="obstacle_zone_clear">Path Clear</string>
+    <string name="obstacle_zone_caution">Caution — Obstacle Approaching</string>
+    <string name="obstacle_zone_warning">Warning — Slow Down</string>
+    <string name="obstacle_zone_danger">STOP — Immediate Obstacle</string>
+    <string name="obstacle_alert_clear">Path clear ahead at %1$d centimeters.</string>
+    <string name="obstacle_alert_caution">Caution. Obstacle %1$s at %2$d centimeters. Prepare to adjust.</string>
+    <string name="obstacle_alert_warning">Warning. Obstacle %1$s at %2$d centimeters. Move %3$s.</string>
+    <string name="obstacle_alert_danger">Stop! Immediate obstacle %1$s at %2$d centimeters. Step %3$s carefully.</string>
+    <string name="obstacle_suggest_right">to your right</string>
+    <string name="obstacle_suggest_left">to your left</string>
+    <string name="obstacle_suggest_stop">back and pause</string>
+    <string name="obstacle_voice_alerts_switch">Spoken navigation alerts</string>
+    <string name="obstacle_sim_distance_label">Simulated Distance (15 cm – 300 cm)</string>
+    <string name="obstacle_sim_direction_label">Simulated Obstacle Direction</string>
+    <string name="obstacle_trigger_alert_btn">Announce Current Guidance</string>
+    <string name="obstacle_camera_check_btn">Check Camera Obstacle Scene</string>
+    <string name="obstacle_camera_scene_result">Camera check complete: brightness %1$d%%, contrast edges %2$s.</string>
+    <string name="obstacle_edge_high">high (likely near object or clutter)</string>
+    <string name="obstacle_edge_moderate">moderate</string>
+    <string name="obstacle_edge_low">low (open or uniform surface)</string>
+    <string name="compass_n">North</string>
+    <string name="compass_ne">Northeast</string>
+    <string name="compass_e">East</string>
+    <string name="compass_se">Southeast</string>
+    <string name="compass_s">South</string>
+    <string name="compass_sw">Southwest</string>
+    <string name="compass_w">West</string>
+    <string name="compass_nw">Northwest</string>
+
+    <!-- R2: Communication Conversion (STT, TTS, Sign/Visual Cards) -->
+    <string name="comm_title">Communication Bridge</string>
+    <string name="comm_subtitle">Speech-to-Text captions, Text-to-Speech voice, and visual sign cards</string>
+    <string name="action_open_comm">Open Communication</string>
+    <string name="comm_tab_stt">Speech to Text</string>
+    <string name="comm_tab_tts">Text to Speech</string>
+    <string name="comm_tab_sign">Sign &amp; Visual Cards</string>
+    <string name="comm_stt_heading">Live Speech-to-Text Captions</string>
+    <string name="comm_stt_start">Start Listening</string>
+    <string name="comm_stt_stop">Stop Listening</string>
+    <string name="comm_stt_clear">Clear Transcript</string>
+    <string name="comm_stt_listening">Listening… Speak clearly into the microphone.</string>
+    <string name="comm_stt_idle">Tap Start Listening to transcribe speech into large readable text.</string>
+    <string name="comm_stt_unavailable">Speech recognition service is not available on this device.</string>
+    <string name="comm_stt_error_no_match">No speech recognized. Please try speaking again.</string>
+    <string name="comm_stt_error_network">Speech recognition requires an active network or offline voice pack.</string>
+    <string name="comm_stt_error_audio">Microphone audio error. Please check microphone access.</string>
+    <string name="comm_stt_error_generic">Speech recognition paused (%1$d). Tap Start Listening to retry.</string>
+    <string name="comm_mic_permission_title">Microphone permission needed</string>
+    <string name="comm_mic_permission_msg">SenseConnect uses the microphone only while you actively tap Start Listening for Speech-to-Text captions.</string>
+    <string name="comm_tts_heading">Type or Tap to Speak Aloud</string>
+    <string name="comm_tts_input_hint">Type your message to speak aloud or display large</string>
+    <string name="comm_tts_speak_btn">Speak Aloud</string>
+    <string name="comm_tts_show_large_btn">Show Full-Screen</string>
+    <string name="comm_quick_phrases_heading">Quick Phrases</string>
+    <string name="comm_phrase_greeting">Hello, I use SenseConnect to communicate.</string>
+    <string name="comm_phrase_water">May I please have some water?</string>
+    <string name="comm_phrase_doctor">Please help me contact a doctor or caregiver.</string>
+    <string name="comm_phrase_thanks">Thank you very much for your patience.</string>
+    <string name="comm_sign_heading">Sign &amp; Gesture Visual Communication Cards</string>
+    <string name="comm_sign_subtitle">Tap any card to show a high-visibility visual card and optionally speak the phrase aloud.</string>
+    <string name="sign_help_title">Help / Assistance</string>
+    <string name="sign_help_gesture">Sign cue: Closed fist with thumb up placed on open palm, lifting upward.</string>
+    <string name="sign_help_spoken">I need help please.</string>
+    <string name="sign_deaf_title">I am Deaf / Hard of Hearing</string>
+    <string name="sign_deaf_gesture">Sign cue: Point index finger to ear, then to mouth; please write or speak clearly facing me.</string>
+    <string name="sign_deaf_spoken">I am hard of hearing. Please face me and speak slowly, or type here.</string>
+    <string name="sign_speech_title">I use Text-to-Speech</string>
+    <string name="sign_speech_gesture">Sign cue: Point to phone screen while showing open palm.</string>
+    <string name="sign_speech_spoken">I have a speech disability and communicate using this app.</string>
+    <string name="sign_emergency_title">Medical Emergency</string>
+    <string name="sign_emergency_gesture">Sign cue: Shake letter E / open palm urgently and point to medical alert.</string>
+    <string name="sign_emergency_spoken">This is a medical emergency. Please call my emergency contact immediately.</string>
+    <string name="sign_directions_title">Need Directions</string>
+    <string name="sign_directions_gesture">Sign cue: Open hand pointing forward with questioning expression.</string>
+    <string name="sign_directions_spoken">Excuse me, could you help guide me to the nearest exit or bus stop?</string>
+    <string name="sign_stop_title">Please Wait / Stop</string>
+    <string name="sign_stop_gesture">Sign cue: Flat palm raised clearly toward the listener.</string>
+    <string name="sign_stop_spoken">Please wait a moment.</string>
+    <string name="comm_fullscreen_title">Visual Communication Card</string>
+    <string name="comm_conversation_log">Conversation Log</string>
+
+    <!-- R3: Emergency Help (SOS) -->
+    <string name="sos_title">Emergency SOS</string>
+    <string name="sos_subtitle">Trusted emergency contacts, optional GPS location sharing, and verified countdown trigger</string>
+    <string name="action_open_sos">Open Emergency SOS</string>
+    <string name="sos_trigger_btn">START SOS COUNTDOWN (5s)</string>
+    <string name="sos_cancel_btn">CANCEL SOS</string>
+    <string name="sos_countdown_active">Sending SOS alert in %1$d seconds… Tap CANCEL SOS to abort.</string>
+    <string name="sos_location_switch">Include GPS location in SOS message</string>
+    <string name="sos_location_desc">Location is fetched only when you explicitly trigger SOS and grant permission.</string>
+    <string name="sos_location_status_none">Location: Not requested (privacy preserved)</string>
+    <string name="sos_location_status_fetching">Location: Fetching coordinates…</string>
+    <string name="sos_location_status_ready">Location ready: %1$.5f, %2$.5f</string>
+    <string name="sos_location_status_denied">Location permission not granted. SOS will send without coordinates.</string>
+    <string name="sos_location_status_unavailable">GPS signal unavailable. SOS will send without coordinates.</string>
+    <string name="sos_contacts_heading">Trusted Emergency Contacts</string>
+    <string name="sos_add_contact_btn">Add Emergency Contact</string>
+    <string name="sos_no_contacts">No emergency contacts added yet. Add at least one trusted contact before using SOS.</string>
+    <string name="sos_contact_name_hint">Contact full name</string>
+    <string name="sos_contact_phone_hint">Phone number (with country code if needed)</string>
+    <string name="sos_contact_relation_hint">Relationship (e.g. Parent, Caregiver, Friend)</string>
+    <string name="sos_contact_primary_check">Set as primary emergency contact</string>
+    <string name="sos_contact_primary_badge">Primary</string>
+    <string name="sos_contact_invalid_name">Enter a valid contact name.</string>
+    <string name="sos_contact_invalid_phone">Enter a valid phone number (at least 7 digits).</string>
+    <string name="sos_contact_saved">Emergency contact saved.</string>
+    <string name="sos_contact_deleted">Emergency contact removed.</string>
+    <string name="sos_confirm_dialog_title">Trigger Emergency SOS?</string>
+    <string name="sos_confirm_dialog_msg">This starts a 5-second cancellable countdown, then opens your messaging app pre-filled for your primary contact (%1$s) and lets you place a call.</string>
+    <string name="sos_dispatch_ready_title">SOS Ready to Send</string>
+    <string name="sos_dispatch_open_sms">Open SMS to %1$s</string>
+    <string name="sos_dispatch_dial">Dial %1$s</string>
+    <string name="sos_dispatch_honest_note">Android requires your final confirmation in the SMS or Phone app to complete delivery. Actual carrier delivery depends on SIM signal and device testing.</string>
+    <string name="sos_message_template">EMERGENCY SOS from %1$s via SenseConnect! I need immediate assistance.</string>
+    <string name="sos_message_with_location">EMERGENCY SOS from %1$s via SenseConnect! I need immediate assistance. My location: https://maps.google.com/?q=%2$.6f,%3$.6f</string>
+    <string name="sos_no_sms_app">No messaging app available on this device. Message copied to clipboard.</string>
+    <string name="sos_no_dialer_app">No phone dialer app available on this device.</string>
+    <string name="sos_cancelled_msg">SOS countdown cancelled.</string>
+    <string name="action_delete">Remove</string>
+    <string name="action_set_primary">Make Primary</string>
+
+    <!-- AI Live Voice Assistant -->
+    <string name="ai_title">AI Voice Assistant</string>
+    <string name="ai_subtitle">Speak naturally to open tools, read documents, navigate obstacles, or adjust settings</string>
+    <string name="action_open_ai_assistant">Open Voice Assistant</string>
+    <string name="ai_state_idle">Ready. Tap Start Speaking and tell me how I can help.</string>
+    <string name="ai_state_listening">Listening… Speak clearly now.</string>
+    <string name="ai_state_thinking">Thinking…</string>
+    <string name="ai_state_speaking">Speaking response…</string>
+    <string name="ai_state_confirm">Confirmation required before proceeding.</string>
+    <string name="ai_btn_start_speaking">Start Speaking</string>
+    <string name="ai_btn_stop_listening">Stop Listening</string>
+    <string name="ai_btn_mute">Mute Voice</string>
+    <string name="ai_btn_unmute">Unmute Voice</string>
+    <string name="ai_btn_cancel">Cancel</string>
+    <string name="ai_btn_configure_proxy">AI Proxy Setup</string>
+    <string name="ai_type_hint">Or type a command (e.g. Open Vision Assist)</string>
+    <string name="ai_btn_send_text">Send</string>
+    <string name="ai_confirm_title">Confirm Sensitive Action</string>
+    <string name="ai_btn_confirm_action">Confirm</string>
+    <string name="ai_btn_cancel_action">Cancel Action</string>
+    <string name="ai_action_cancelled">Action cancelled.</string>
+    <string name="ai_proxy_missing_title">Live AI Proxy Required</string>
+    <string name="ai_proxy_missing_body">To keep Gemini API keys off this device, connect your SenseConnect AI backend proxy URL. Core assistive tools (Vision OCR, Obstacle Assist, Communication, SOS) remain usable offline without AI.</string>
+    <string name="ai_proxy_dialog_title">Configure Secure AI Proxy URL</string>
+    <string name="ai_proxy_dialog_hint">https://your-proxy.onrender.com</string>
+    <string name="ai_proxy_dialog_help">Enter your deployed HTTPS FastAPI proxy URL (or http://10.0.2.2:8000 on Android Emulator). SenseConnect automatically uses /chat and /health. API keys remain on the server only.</string>
+    <string name="ai_proxy_saved">AI proxy URL saved securely.</string>
+    <string name="ai_proxy_invalid_url">Enter a valid HTTPS URL (or localhost / 10.0.2.2 for local development).</string>
+    <string name="ai_proxy_test_btn">Test Connection</string>
+    <string name="ai_proxy_testing">Testing backend connection…</string>
+    <string name="ai_proxy_health_ok">Connected to Gemini proxy (%1$s). Ready to use.</string>
+    <string name="ai_proxy_health_no_key">Proxy reached, but GEMINI_API_KEY is not configured on the server yet.</string>
+    <string name="ai_proxy_health_failed">Could not reach proxy health check (%1$s).</string>
+    <string name="ai_btn_retry_last">Retry Last Request</string>
+    <string name="ai_error_service_unavailable">The AI proxy server is running, but GEMINI_API_KEY is not configured on the server. Core offline tools remain available.</string>
+    <string name="ai_error_action_launch_failed">I could not open that SenseConnect feature on this device.</string>
+    <string name="ai_error_not_configured">Live AI is not configured yet. Configure the secure Gemini backend proxy to enable voice conversations. You can still use all offline SenseConnect tools directly.</string>
+    <string name="ai_error_network">Cannot reach the AI assistant right now. Check your internet connection or proxy server. Core SenseConnect tools still work offline.</string>
+    <string name="ai_error_timeout">The AI assistant took too long to respond. Please try again.</string>
+    <string name="ai_error_unauthorized">AI proxy rejected authorization. Please sign in again or check proxy auth settings.</string>
+    <string name="ai_error_rate_limited">AI service is busy right now. Please wait a moment and try again.</string>
+    <string name="ai_error_server">AI backend returned an error. Please try again shortly.</string>
+    <string name="ai_error_invalid_response">Received an unexpected AI response format. Please try rephrasing your request.</string>
+    <string name="ai_mic_rationale_title">Microphone permission for Voice Assistant</string>
+    <string name="ai_mic_rationale_msg">SenseConnect uses the microphone only while you tap Start Speaking. It never records continuously in the background.</string>
+    <string name="ai_transcript_heading">Conversation</string>
+    <string name="ai_transcript_empty">Example commands: "Open Vision Assist", "Read this document", "Open Obstacle Navigation", "Start Speech to Text", "Change language to Telugu", "Help me send an SOS".</string>
+    <string name="ai_action_executed_language">Language updated to %1$s.</string>
+    <string name="ai_action_executed_contrast_on">High contrast mode turned on.</string>
+    <string name="ai_action_executed_contrast_off">High contrast mode turned off.</string>
+    <string name="ai_role_user_prefix">You:</string>
+    <string name="ai_role_assistant_prefix">Assistant:</string>
+    <string name="ai_role_system_prefix">Notice:</string>
+</resources>
