@@ -90,4 +90,5 @@ class HealthResponse(BaseModel):
     status: Literal["ok", "degraded"]
     service: str
     model: str
+    configuredModel: str = ""
     apiKeyConfigured: bool

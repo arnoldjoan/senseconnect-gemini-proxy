@@ -45,7 +45,7 @@ gcloud run deploy senseconnect-gemini-proxy \
   --source . \
   --region asia-south1 \
   --allow-unauthenticated \
-  --set-env-vars GEMINI_MODEL=gemini-2.5-flash,RATE_LIMIT_PER_MINUTE=30 \
+  --set-env-vars GEMINI_MODEL=gemini-3.8-flash,RATE_LIMIT_PER_MINUTE=30 \
   --set-secrets GEMINI_API_KEY=GEMINI_API_KEY:latest
 ```
 

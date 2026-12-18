@@ -83,7 +83,8 @@ async def health_check(
     return HealthResponse(
         status="ok" if configured else "degraded",
         service="senseconnect-gemini-proxy",
-        model=service.model,
+        model=service.active_model,
+        configuredModel=service.configured_model,
         apiKeyConfigured=configured,
     )
 
@@ -121,19 +122,22 @@ async def _handle_chat(
     except ProxyServiceError as exc:
         elapsed_ms = int((time.monotonic() - start) * 1000)
         logger.warning(
-            "req=%s status=%d code=%s elapsed_ms=%d",
+            "req=%s status=%d code=%s upstream_status=%s elapsed_ms=%d diagnostic=%s",
             req_id,
             exc.status_code,
             exc.code,
+            exc.upstream_status,
             elapsed_ms,
+            exc.diagnostic,
         )
         raise HTTPException(status_code=exc.status_code, detail=exc.message) from exc
 
     elapsed_ms = int((time.monotonic() - start) * 1000)
     # Safe structured log: never logs API key, bearer token, or private user utterance text.
     logger.info(
-        "req=%s status=200 lang=%s role=%s action=%s confirm=%s elapsed_ms=%d",
+        "req=%s status=200 model=%s lang=%s role=%s action=%s confirm=%s elapsed_ms=%d",
         req_id,
+        result.model,
         payload.language,
         payload.userRole,
         result.action.value,
